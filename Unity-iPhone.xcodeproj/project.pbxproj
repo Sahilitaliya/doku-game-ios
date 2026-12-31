@@ -137,7 +137,6 @@
 		9E277B346B541C2D072C5489 /* IUnityGraphicsMetal.h in Headers */ = {isa = PBXBuildFile; fileRef = 894C1B251937BE1BC2B4D36C /* IUnityGraphicsMetal.h */; };
 		A207889197A446B92EBEE772 /* UnityPurchasing.m in Sources */ = {isa = PBXBuildFile; fileRef = 3B5211DE4BADE84A27EFC97A /* UnityPurchasing.m */; };
 		A3DA3A11C7EA8DF9504ADC10 /* PurchaseFailureReason.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F73B02DF1CE7B38A7DFA35 /* PurchaseFailureReason.swift */; };
-		A46C606255400EDDA9662E62 /* unity-plugin-library.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 93C17CBDE3641F6FBF31B90F /* unity-plugin-library.xcframework */; };
 		A9EA7FF91A5FBD41725E42BA /* RenewalStateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 920B952E910D0136C3DD0BAD /* RenewalStateExtensions.swift */; };
 		AF2786F2943EBE0A756F21CC /* NSUserDefaults.mm in Sources */ = {isa = PBXBuildFile; fileRef = 5D2B6D2D12B065A216EB6E1F /* NSUserDefaults.mm */; };
 		BEE3E21D322649C83B0DD4DC /* LaunchScreen-iPhone.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5A3A1B4C3FB1FC90023B942E /* LaunchScreen-iPhone.storyboard */; };
@@ -736,7 +735,6 @@
 		9282457715F9AC625A54964C /* Generics__79.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Generics__79.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Generics__79.cpp; sourceTree = SOURCE_ROOT; };
 		92B4B599FF267895520106CB /* Unity.Purchasing.AppleMacosStub.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Unity.Purchasing.AppleMacosStub.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Unity.Purchasing.AppleMacosStub.cpp; sourceTree = SOURCE_ROOT; };
 		92E17166D3BDB3EA24239E77 /* mscorlib__20.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = mscorlib__20.cpp; path = Il2CppOutputProject/Source/il2cppOutput/mscorlib__20.cpp; sourceTree = SOURCE_ROOT; };
-		93C17CBDE3641F6FBF31B90F /* unity-plugin-library.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = "unity-plugin-library.xcframework"; path = "Frameworks/com.google.ads.mobile/Plugins/iOS/unity-plugin-library.xcframework"; sourceTree = SOURCE_ROOT; };
 		93DCE62BE3E166440E8359CE /* Unity.Addressables_CodeGen.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = Unity.Addressables_CodeGen.c; path = Il2CppOutputProject/Source/il2cppOutput/Unity.Addressables_CodeGen.c; sourceTree = SOURCE_ROOT; };
 		93E6825D15CDF948BB0DCB44 /* Il2CppCCalculateTypeValues2.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Il2CppCCalculateTypeValues2.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Il2CppCCalculateTypeValues2.cpp; sourceTree = SOURCE_ROOT; };
 		93FFBC9F9EDC40C5C120A52A /* Unity.Purchasing.LiveContentAdapterService.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Unity.Purchasing.LiveContentAdapterService.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Unity.Purchasing.LiveContentAdapterService.cpp; sourceTree = SOURCE_ROOT; };
@@ -1128,7 +1126,6 @@
 				9D690CDF21BFD3E3005026B1 /* UIKit.framework in Frameworks */,
 				7F4E05AB2717219200A2CBE4 /* libGameAssembly.a in Frameworks */,
 				9D0A618B21BFE7F30094DC33 /* libiconv.2.tbd in Frameworks */,
-				A46C606255400EDDA9662E62 /* unity-plugin-library.xcframework in Frameworks */,
 				DE133B40C9E761C656438C23 /* unity-plugin-library.xcframework in Frameworks */,
 				01F967D36F74C7C4205C1BD6 /* lib_burst_generated.a in Frameworks */,
 				63ACF7178776C648B96974EB /* baselib.a in Frameworks */,
@@ -2050,7 +2047,6 @@
 		5D89C00FCE567A7282D56CBF /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				93C17CBDE3641F6FBF31B90F /* unity-plugin-library.xcframework */,
 			);
 			path = iOS;
 			sourceTree = "<group>";
