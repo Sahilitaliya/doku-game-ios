@@ -1,0 +1,81 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void UnityIapLocalReceiptValidator_Register_m9E05C2B7AF20D994CE6A7F39E6AD592D0A93D5F5 (void);
+extern void UnityIapLocalReceiptValidator_ValidateAsync_mF694A2D859DB226DB412E96B441DCC706F1E7C45 (void);
+extern void UnityIapLocalReceiptValidator_ValidateGooglePlay_m04EEC9360A7F9D8C42797EBA00CAB4E0FE5E22E2 (void);
+extern void UnityIapLocalReceiptValidator_ValidateApple_m279F0D678354C609AD4DFCCA0CB2E2B702C39BB4 (void);
+extern void UnityIapLocalReceiptValidator_ValidateUnsupportedStore_mAE0942A4E3C385680FC26DF83E09C62FFE3B3C16 (void);
+extern void UnityIapLocalReceiptValidator_ContainsProduct_m4359054608A9FE22DA00D78F30F6B7AE469AC18C (void);
+extern void UnityIapLocalReceiptValidator_GetTangleData_mA3AC25E421DC1E816E12500EAE2953A5AFAA236D (void);
+extern void UnityIapLocalReceiptValidator_FindType_m78DE7D3C28980A24D80D5AF93ACA4B23F5D5BFBA (void);
+extern void UnityIapLocalReceiptValidator_Success_m4D1BFFA7686C2F0DF60C8EF169D48E7AB470288A (void);
+extern void UnityIapLocalReceiptValidator_Failure_m3A3F56B6D6D28D81AB4167866A119F5D468DC183 (void);
+extern void UnityIapLocalReceiptValidator_ConfigurationFailure_mEA4EFCD8E204EFCEA5FCDB2B0A91A8DFBAF1B7FB (void);
+extern void UnityIapLocalReceiptValidator_LoadedAssemblies_m2DD20A6F5A8EBC2FC811FD8A54BE69EC2C8F6BEB (void);
+extern void UnityIapLocalReceiptValidator__cctor_mAD61B6DE12822B4F61700535C8F36ABEF49B27D6 (void);
+extern void State_Reset_mCCF11F30C8A7F5337D5FB7F1DEEDD00A3A125F1A (void);
+extern void State__ctor_m2DE37280E456F6B945B716725F19C6FF00F7DE7A (void);
+static Il2CppMethodPointer s_methodPointers[15] = 
+{
+	UnityIapLocalReceiptValidator_Register_m9E05C2B7AF20D994CE6A7F39E6AD592D0A93D5F5,
+	UnityIapLocalReceiptValidator_ValidateAsync_mF694A2D859DB226DB412E96B441DCC706F1E7C45,
+	UnityIapLocalReceiptValidator_ValidateGooglePlay_m04EEC9360A7F9D8C42797EBA00CAB4E0FE5E22E2,
+	UnityIapLocalReceiptValidator_ValidateApple_m279F0D678354C609AD4DFCCA0CB2E2B702C39BB4,
+	UnityIapLocalReceiptValidator_ValidateUnsupportedStore_mAE0942A4E3C385680FC26DF83E09C62FFE3B3C16,
+	UnityIapLocalReceiptValidator_ContainsProduct_m4359054608A9FE22DA00D78F30F6B7AE469AC18C,
+	UnityIapLocalReceiptValidator_GetTangleData_mA3AC25E421DC1E816E12500EAE2953A5AFAA236D,
+	UnityIapLocalReceiptValidator_FindType_m78DE7D3C28980A24D80D5AF93ACA4B23F5D5BFBA,
+	UnityIapLocalReceiptValidator_Success_m4D1BFFA7686C2F0DF60C8EF169D48E7AB470288A,
+	UnityIapLocalReceiptValidator_Failure_m3A3F56B6D6D28D81AB4167866A119F5D468DC183,
+	UnityIapLocalReceiptValidator_ConfigurationFailure_mEA4EFCD8E204EFCEA5FCDB2B0A91A8DFBAF1B7FB,
+	UnityIapLocalReceiptValidator_LoadedAssemblies_m2DD20A6F5A8EBC2FC811FD8A54BE69EC2C8F6BEB,
+	UnityIapLocalReceiptValidator__cctor_mAD61B6DE12822B4F61700535C8F36ABEF49B27D6,
+	State_Reset_mCCF11F30C8A7F5337D5FB7F1DEEDD00A3A125F1A,
+	State__ctor_m2DE37280E456F6B945B716725F19C6FF00F7DE7A,
+};
+static const int32_t s_InvokerIndices[15] = 
+{
+	28074,
+	22802,
+	26114,
+	26114,
+	26114,
+	22317,
+	26114,
+	26114,
+	27987,
+	20670,
+	20670,
+	27987,
+	28074,
+	16596,
+	16596,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Hyperbyte_Tools_InAppPurchase_UnityIap_Validation_CodeGenModule;
+const Il2CppCodeGenModule g_Hyperbyte_Tools_InAppPurchase_UnityIap_Validation_CodeGenModule = 
+{
+	"Hyperbyte.Tools.InAppPurchase.UnityIap.Validation.dll",
+	15,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

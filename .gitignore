@@ -1,0 +1,6 @@
+build/
+DerivedData/
+Pods/
+*.ipa
+.DS_Store
+Doku Game_BurstDebugInformation_DoNotShip/
